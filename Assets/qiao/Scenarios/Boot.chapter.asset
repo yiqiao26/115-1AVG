@@ -44,9 +44,41 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u5973\u534A\u8EAB\u958B\u5FC3"
+      - "\u6797\u5C0F\u6674"
+      - "\u958B\u5FC3"
+      - 
+      - 
+      - 
+      - 
+      - 1
+      - 
+      - "\u5973\u534A\u8EAB\u958B\u5FC3.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u7537\u751F\u534A\u8EAB\u64D4\u6182"
+      - "\u9673\u5B87\u54F2"
+      - "\u64D4\u6182"
+      - 
+      - 
+      - 
+      - 
+      - 1
+      - 
+      - "\u7537\u751F\u534A\u8EAB\u64D4\u6182.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/qiao/Scenarios/qiao.xls:Character
     type: 1
-    textLength: 166
+    textLength: 208
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 87b29668617bdf14e974f1e132f009f7, type: 3}
   - rows:
@@ -72,9 +104,39 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u5B78\u6821"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5B78\u6821 .png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u5BB6\u88E1"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5BB6\u88E1.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/qiao/Scenarios/qiao.xls:Texture
     type: 1
-    textLength: 112
+    textLength: 133
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 87b29668617bdf14e974f1e132f009f7, type: 3}
   - rows:
