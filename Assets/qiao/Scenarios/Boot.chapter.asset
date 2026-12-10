@@ -64,7 +64,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "Icon\\\u5973\u56B4\u8085"
+      - "Icon\\\u5973\u958B\u5FC3"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -88,7 +88,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "Icon\\\u5973\u958B\u5FC3"
+      - "Icon\\\u75371"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -105,6 +105,14 @@ MonoBehaviour:
       - 1
       - 
       - "\u5973\u534A\u8EAB\u64D4\u6182.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon\\\u5973\u614C\u5F35"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -121,12 +129,20 @@ MonoBehaviour:
       - 1
       - 
       - "\u7537\u751F\u534A\u8EABpng.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon\\\u75372"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/qiao/Scenarios/qiao.xls:Character
     type: 1
-    textLength: 268
+    textLength: 282
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 87b29668617bdf14e974f1e132f009f7, type: 3}
   - rows:
