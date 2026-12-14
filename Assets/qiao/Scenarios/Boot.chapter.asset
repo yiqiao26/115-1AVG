@@ -179,7 +179,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u5B78\u6821 .png"
+      - "\u5B78\u6821.png"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -216,6 +216,21 @@ MonoBehaviour:
     - rowIndex: 4
       debugIndex: 4
       strings:
+      - "\u5BB6"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5BB6.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
       - Event01
       - Sprite
       - 
@@ -224,13 +239,43 @@ MonoBehaviour:
       - 
       - 
       - 
-      - Event/02
+      - Event/02-2
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - CG01
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 222-2
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 7
+      strings:
+      - CG02
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 333
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/qiao/Scenarios/qiao.xls:Texture
     type: 1
-    textLength: 169
+    textLength: 204
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 87b29668617bdf14e974f1e132f009f7, type: 3}
   - rows:
